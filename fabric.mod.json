@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "litematica_fixer",
+  "version": "1.0.0",
+  "name": "Litematica fixer",
+  "description": "Auto-fishing helper: casts, reels in the moment the bar hits green, then casts again.",
+  "authors": [ "you" ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "com.litematicafixer.LitematicaFixer" ]
+  },
+  "mixins": [ "litematica_fixer.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
